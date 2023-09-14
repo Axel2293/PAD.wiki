@@ -1,4 +1,4 @@
-#Nominal
+# Nominal
 - gender: Axel
 - hypertension:
 - heart_disease: Sam 
