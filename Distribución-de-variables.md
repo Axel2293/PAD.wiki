@@ -1,13 +1,13 @@
 # Nominal
 - gender: Axel
-- hypertension:
+- hypertension:Fix
 - heart_disease: Sam 
 - work_type:
 - Residence_type: 
 - smoking_status: Axel
-- stroke: 
+- stroke: Fix
 
 # Ratio
 - age: Axel
 - avg_glucose_level: Sam
-- bmi: 
+- bmi: Fix
