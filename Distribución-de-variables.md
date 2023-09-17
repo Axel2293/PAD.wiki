@@ -2,8 +2,8 @@
 - gender: Axel
 - hypertension:Fix
 - heart_disease: Sam 
-- work_type:
-- Residence_type: 
+- work_type: Robert
+- Residence_type: Robert 
 - smoking_status: Axel
 - stroke: Fix
 
