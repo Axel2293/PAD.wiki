@@ -1,7 +1,7 @@
 ## Problematicas
 * Los datos NaN en la columna _bmi_.
 Para los datos NaN en BMI tenemos 2 opciones
-1. Eliminar las filas con NaN: 
+> 1. Eliminar las filas con NaN: 
 implicaría la perdida de 40 filas que si tuvieron un stroke, lo cual es el 16% de las observaciones que si tuvieron un stroke. Eliminarlas implica reducir aún más nuestros samples, que de por si ya son pocos ya que solo el 5 % de las observaciones (5110) registraron tener un stroke.
 
 Eliminar filas podría implicar que, si se da el caso, borremos categorías que solo se encuentran en esas filas, por ejemplo, podría ser que todos los datos con NaN son de tipo de trabajo rural y solo se encuentra esta categoría en estos datos, así que tendríamos que verificar que no exista alguna categoría que se extinguiría a la hora de borrar.
