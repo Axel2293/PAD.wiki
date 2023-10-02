@@ -3,7 +3,7 @@
 - hypertension:Fix
 - heart_disease: Sam 
 - work_type: Robert
-- Residence_type: Robert 
+- residence_type: Robert 
 - ever_married: Robert
 - smoking_status: Axel
 - stroke: Fix
