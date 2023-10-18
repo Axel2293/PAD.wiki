@@ -1,6 +1,9 @@
 # Bivariado
 - Axel: Con respecto a STROKE - AGE, SMOKING STATUS
 
+# Analisis de correlación
+
+
 
 # Nominal
 - gender: Axel
