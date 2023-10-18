@@ -1,5 +1,5 @@
 # Bivariado
-- Axel: Age, stroke, smoking status
+- Axel: Con respecto a STROKE - AGE, SMOKING STATUS
 
 
 # Nominal
