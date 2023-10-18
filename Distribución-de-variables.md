@@ -1,3 +1,7 @@
+# Bivariado
+- Axel: Age, stroke, smoking status
+
+
 # Nominal
 - gender: Axel
 - hypertension:Fix
