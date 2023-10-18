@@ -1,5 +1,6 @@
 # Bivariado
 - Axel: Con respecto a STROKE - AGE, SMOKING STATUS
+- Fix: hypertension con respecto a ever_married y work_type
 
 # Analisis de correlación
 
