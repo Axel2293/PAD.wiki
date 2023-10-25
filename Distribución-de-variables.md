@@ -2,7 +2,7 @@
 - Axel: Con respecto a STROKE - AGE, SMOKING STATUS
 - Fix: hypertension - ever_married y work_type
 - Robert: residence_type - stroke, hypertension
-
+- Sam: Con respecto a STROKE -heart_disease, avg_glucose_level
 # Analisis de correlación
 
 
