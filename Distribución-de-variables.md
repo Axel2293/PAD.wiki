@@ -1,6 +1,6 @@
 # Bivariado
 - Axel: Con respecto a STROKE - AGE, SMOKING STATUS, GENDER
-- Fix: hypertension - ever_married y work_type
+- Fix: hypertension - ever_married, work_type y stroke
 - Robert: residence_type - stroke, hypertension
 - Sam: Con respecto a STROKE -heart_disease, avg_glucose_level, everMarried
      
